@@ -9,7 +9,7 @@ title: IGLM
 tagline: Software y Asesoría Agrícola
 
 description: >-
-  Apps móviles profesionales para el campo colombino. Monitoreo de plagas,
+  Apps móviles profesionales para el campo colombiano. Monitoreo de plagas,
   planificación de labores, gestión de cosechas y asesoría agropecuaria.
   Por Lucas Mateo Tabares Franco — Universidad de Caldas.
 
@@ -132,6 +132,8 @@ compress_html:
     envs: [development]
 
 exclude:
+  - beacon
+  - AGENTS.md
   - "*.gem"
   - "*.gemspec"
   - docs
