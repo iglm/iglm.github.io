@@ -53,3 +53,8 @@ Sitio Jekyll (tema Chirpy): `_posts/` artículos, `_tabs/` páginas,
 - Sitio principal editorial: https://lucasmateo.cloud. Este GitHub Pages conserva proyectos, apps y páginas legales enlazadas desde tiendas.
 - No borrar rutas de privacidad/términos mientras una app las referencie; verificar enlaces tras cada cambio.
 - Autor siempre completo: **Lucas Mateo Tabares Franco**.
+
+
+## Licencias
+
+El tema Chirpy es MIT de Cotes Chung (ver `LICENSE`). El contenido propio de Lucas Mateo Tabares Franco no se licencia por esa vía salvo indicación expresa en cada página.
