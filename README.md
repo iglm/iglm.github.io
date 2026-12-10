@@ -47,3 +47,9 @@ conserva como página de proyectos y páginas legales de las apps.
 Sitio Jekyll (tema Chirpy): `_posts/` artículos, `_tabs/` páginas,
 `_data/` datos del sitio, `assets/` recursos y carpetas por proyecto
 (`finca-cafetera/`, entre otras).
+
+## Estado y mantenimiento (2026-12-10)
+
+- Sitio principal editorial: https://lucasmateo.cloud. Este GitHub Pages conserva proyectos, apps y páginas legales enlazadas desde tiendas.
+- No borrar rutas de privacidad/términos mientras una app las referencie; verificar enlaces tras cada cambio.
+- Autor siempre completo: **Lucas Mateo Tabares Franco**.
