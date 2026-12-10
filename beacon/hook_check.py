@@ -22,9 +22,20 @@ DAY_S = 24 * 3600
 
 
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "gembridge-beacon-hook/1"})
+    # GitHub raw cachea 404 negativos: reintento anti-caché por minuto.
+    import time
+    for attempt_url in (url, url + ("&" if "?" in url else "?") + f"t={int(time.time())//60}"):
+        try:
+            return _fetch_once(attempt_url, url)
+        except Exception:
+            if attempt_url != url: raise
+    raise ValueError("fetch")
+
+def _fetch_once(url, orig_url):
+    req = urllib.request.Request(url, headers={"User-Agent": "gembridge-beacon-hook/1",
+                                               "Cache-Control": "no-cache"})
     with urllib.request.urlopen(req, timeout=10) as r:
-        if r.geturl().split("/")[2] != url.split("/")[2]:
+        if r.geturl().split("/")[2] != orig_url.split("/")[2]:
             raise ValueError("redirección a otro host")
         data = r.read(MAX_BYTES + 1)
     if len(data) > MAX_BYTES:
