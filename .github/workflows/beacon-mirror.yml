@@ -1,0 +1,38 @@
+name: beacon-mirror
+# Espejo del beacon GemBridge: segunda fuente del hook de despertar.
+# Trae beacon.json + firma desde la fuente primaria y commitea solo si cambio.
+# Sin secretos: usa el GITHUB_TOKEN del propio workflow.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: beacon-mirror
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Traer beacon primario
+        run: |
+          set -euo pipefail
+          curl -fsSL --max-time 30 https://gembridge.lucasmateo.cloud/beacon/beacon.json -o /tmp/beacon.json
+          curl -fsSL --max-time 30 https://gembridge.lucasmateo.cloud/beacon/beacon.json.sig -o /tmp/beacon.json.sig
+          python3 -c "import json,sys; d=json.load(open('/tmp/beacon.json')); assert d.get('seq') and d.get('expires_at'); print('seq', d['seq'], 'expires', d['expires_at'])"
+          cp /tmp/beacon.json beacon/beacon.json
+          cp /tmp/beacon.json.sig beacon/beacon.json.sig
+      - name: Commit si cambio
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- beacon/beacon.json beacon/beacon.json.sig; then
+            echo "sin cambios"
+            exit 0
+          fi
+          git config user.name "beacon-mirror"
+          git config user.email "beacon-mirror@users.noreply.github.com"
+          git add beacon/beacon.json beacon/beacon.json.sig
+          git commit -m "beacon: espejo automatico desde gembridge.lucasmateo.cloud"
+          git push
