@@ -5,6 +5,8 @@ on:
       - main
       - master
     paths-ignore:
+      - 'beacon/**'
+      - 'AGENTS.md'
       - .gitignore
       - README.md
       - LICENSE
