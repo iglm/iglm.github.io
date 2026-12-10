@@ -34,3 +34,16 @@ Aquí viven las páginas públicas de sus proyectos: las apps de gestión agríc
 
 > Hecho en Colombia 🇨🇴
 > Powered by [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) Jekyll Theme
+
+## 🌐 Sitio principal
+
+La presencia editorial principal de **Lucas Mateo Tabares Franco**
+vive en https://lucasmateo.cloud (catálogo completo de libros con
+lectura gratuita y DOI de Zenodo). Este sitio de GitHub Pages se
+conserva como página de proyectos y páginas legales de las apps.
+
+## 🗂️ Estructura
+
+Sitio Jekyll (tema Chirpy): `_posts/` artículos, `_tabs/` páginas,
+`_data/` datos del sitio, `assets/` recursos y carpetas por proyecto
+(`finca-cafetera/`, entre otras).
