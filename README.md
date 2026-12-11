@@ -1,3 +1,18 @@
+<p align="center"><img src="assets/readme-hero.svg" alt="IGLM — Lucas Mateo Tabares Franco" width="100%"></p>
+
+<p align="center">[![Sitio](https://img.shields.io/badge/sitio-iglm.github.io-16a34a?style=flat-square)](https://iglm.github.io) [![Libros](https://img.shields.io/badge/115%20libros-DOI%20verificado-0f3d24?style=flat-square)](https://github.com/iglm/lucas-mateo-books-catalog) [![Last commit](https://img.shields.io/github/last-commit/iglm/iglm.github.io?style=flat-square&color=f59e0b)](https://github.com/iglm/iglm.github.io/commits) [![Author](https://img.shields.io/badge/author-Lucas%20Mateo%20Tabares%20Franco-7c4a12?style=flat-square)](https://lucasmateo.cloud)</p>
+
+## Arquitectura en una mirada
+
+```mermaid
+flowchart LR
+  A["🌱 Campo y extensión"] --> B["📱 Apps agrícolas"]
+  A --> C["📚 Libros con DOI"]
+  B --> D["🌐 iglm.github.io"]
+  C --> D
+  D --> E["☕ Caficultores y técnicos"]
+```
+
 # 🌱 IGLM — Software y Asesoría Agrícola
 
 Sitio web profesional de **Lucas Mateo Tabares Franco** — Ingeniero Agrónomo (Universidad de Caldas) y extensionista de la Federación Nacional de Cafeteros en Sevilla, Valle del Cauca, Colombia.
