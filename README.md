@@ -70,6 +70,74 @@ Sitio Jekyll (tema Chirpy): `_posts/` artículos, `_tabs/` páginas,
 - Autor siempre completo: **Lucas Mateo Tabares Franco**.
 
 
+## 🔀 Flujos de trabajo
+
+Estos tres diagramas explican cómo se produce y se mantiene este sitio: qué
+piezas lo componen, cómo llega un visitante desde una app o un libro hasta la
+página correcta y cómo se verifica cada cambio antes de publicarlo. El sitio
+principal editorial vive en [lucasmateo.cloud](https://lucasmateo.cloud);
+este GitHub Pages conserva proyectos, apps y páginas legales.
+
+### 1. Arquitectura
+
+El contenido nace en este repositorio (Jekyll con tema Chirpy), se construye
+en GitHub Actions y se sirve en [iglm.github.io](https://iglm.github.io),
+enlazado con las apps, el catálogo de libros y el sitio principal.
+
+```mermaid
+flowchart TD
+  Repo["📦 Repositorio iglm.github.io<br/>Jekyll · tema Chirpy"]
+  Contenido["✍️ Contenido<br/>_posts · _tabs · _data · assets"]
+  Apps["📱 Páginas de apps<br/>Finca Cafetera y demás"]
+  Legal["⚖️ Páginas legales<br/>privacidad y términos"]
+  Actions["🤖 GitHub Actions<br/>pages-deploy"]
+  Sitio["🌐 iglm.github.io<br/>sitio publicado"]
+  Principal["🏠 lucasmateo.cloud<br/>sitio editorial principal"]
+  Repo --> Contenido
+  Repo --> Apps
+  Repo --> Legal
+  Contenido --> Actions
+  Apps --> Actions
+  Legal --> Actions
+  Actions --> Sitio
+  Sitio <--> Principal
+```
+
+### 2. Flujo de trabajo y uso
+
+El visitante (cliente de una app, lector o técnico) llega desde una tienda,
+un libro o un buscador; el sitio actúa como hub que lo enruta a la herramienta
+o página que necesita, y cada visita deja una señal útil: qué se consultó y
+qué enlace debe seguir vivo.
+
+```mermaid
+flowchart LR
+  A["1️⃣ Visitante<br/>caficultor, lector o cliente"] --> B["2️⃣ Hub del sitio<br/>iglm.github.io"]
+  B --> C["3️⃣ Herramientas y páginas<br/>apps · libros · legales"]
+  C --> D["4️⃣ Uso real<br/>descarga, lectura o consulta"]
+  D --> E{"¿Enlace o ruta<br/>rota?"}
+  E -->|"Sí"| F["🚧 Corrección en el repo<br/>sin borrar rutas legales"]
+  F --> B
+  E -->|"No"| G["5️⃣ Reporte de estado<br/>enlaces verificados"]
+```
+
+### 3. Verificación y calidad
+
+Antes de publicar, un verificador distinto de quien escribió el cambio
+relee el resultado, comprueba enlaces y rutas legales, y deja evidencia con
+hash del commit; la CI de despliegue es la compuerta mecánica final.
+
+```mermaid
+flowchart TD
+  Cambio["✍️ Cambio en el repo<br/>contenido o estructura"] --> Hash["🔐 Commit con hash<br/>evidencia del cambio"]
+  Hash --> Verif["🧑‍⚖️ Verificador distinto<br/>relee y prueba enlaces"]
+  Verif --> Ok{"¿Enlaces y rutas<br/>legales en verde?"}
+  Ok -->|"No"| Corr["↩️ Corrección concreta<br/>antes de publicar"]
+  Corr --> Cambio
+  Ok -->|"Sí"| CI["🤖 CI pages-deploy<br/>construcción Jekyll"]
+  CI --> Pub["✅ Publicado en<br/>iglm.github.io"]
+```
+
 ## Licencias
 
 El tema Chirpy es MIT de Cotes Chung (ver `LICENSE`). El contenido propio de Lucas Mateo Tabares Franco no se licencia por esa vía salvo indicación expresa en cada página.
