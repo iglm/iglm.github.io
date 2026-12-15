@@ -1,3 +1,7 @@
+**Idioma / Language:** **Español** · [English](README.en.md)
+
+> **Página puente:** el sitio oficial de Lucas Mateo Tabares Franco es https://lucasmateo.cloud — este GitHub Pages enlaza hacia allá y no compite con él. / **Bridge page:** the official site is https://lucasmateo.cloud.
+
 <p align="center"><img src="assets/readme-hero.svg" alt="IGLM — Lucas Mateo Tabares Franco" width="100%"></p>
 
 <p align="center">[![Sitio](https://img.shields.io/badge/sitio-iglm.github.io-16a34a?style=flat-square)](https://iglm.github.io) [![Libros](https://img.shields.io/badge/115%20libros-DOI%20verificado-0f3d24?style=flat-square)](https://github.com/iglm/lucas-mateo-books-catalog) [![Last commit](https://img.shields.io/github/last-commit/iglm/iglm.github.io?style=flat-square&color=f59e0b)](https://github.com/iglm/iglm.github.io/commits) [![Author](https://img.shields.io/badge/author-Lucas%20Mateo%20Tabares%20Franco-7c4a12?style=flat-square)](https://lucasmateo.cloud)</p>
