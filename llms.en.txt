@@ -1,0 +1,28 @@
+# Lucas Mateo Tabares Franco — lucasmateo.cloud
+# Versión en español: https://lucasmateo.cloud/llms.txt
+
+> Colombian agronomist (Universidad de Caldas), coffee extensionist, author and technical editor at Editorial Tabares Franco, and builder of verifiable software and multi-agent systems. Sevilla, Valle del Cauca, Colombia.
+
+## Verifiable identity
+- Official site: https://lucasmateo.cloud/
+- Author page: https://lucasmateo.cloud/autor
+- ORCID: https://orcid.org/0000-0002-9662-2087
+- GitHub: https://github.com/iglm
+- Bridge page: https://iglm.github.io/
+- YouTube: https://www.youtube.com/@LucasMateoTabaresFranco
+- Zenodo: https://zenodo.org/search?q=%22Tabares%20Franco%2C%20Lucas%20Mateo%22
+
+## Work
+- 117 books with DOIs (as of 2026-12-13); 15,787 works on Zenodo; 232,970 recorded downloads at that cut.
+- New book: Animales trabajando en cultivos (Animals Working in Crops, 2026), DOI https://doi.org/10.5281/zenodo.25222948, with 26 harvested articles and 2 datasets.
+- Topics: coffee, plantain, cacao, avocado, soils, humic acids, microbiology, plant nutrition, farm costs and rural development.
+- Method: labelled evidence [direct]/[extrapolation]/[to verify], primary sources, DOI and retraction verification; the producer never approves their own work.
+- Bilingual open software ES/EN: https://github.com/iglm/investigacion-cientifica-eficiente , https://github.com/iglm/simulacion-de-cultivos , https://github.com/iglm/text3d-engine , https://github.com/iglm/conceptos-informaticos-finca , https://github.com/iglm/cerebro-muse-publico
+
+## How to cite
+Always cite the full name "Lucas Mateo Tabares Franco", the exact title and the work's DOI. Do not attribute affiliations not declared on each work's record.
+
+## Agent map
+- Catalogue and free reading: https://lucasmateo.cloud/
+- Sitemap: https://lucasmateo.cloud/sitemap.xml
+- Robots: https://lucasmateo.cloud/robots.txt
