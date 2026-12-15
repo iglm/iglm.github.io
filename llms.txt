@@ -1,0 +1,28 @@
+# Lucas Mateo Tabares Franco — lucasmateo.cloud
+# English version: https://lucasmateo.cloud/llms.en.txt
+
+> Ingeniero agrónomo colombiano (Universidad de Caldas), extensionista cafetero, autor y editor técnico de Editorial Tabares Franco, y constructor de software y sistemas multiagente verificables. Sevilla, Valle del Cauca, Colombia.
+
+## Identidad verificable / Verifiable identity
+- Sitio oficial: https://lucasmateo.cloud/
+- Autor: https://lucasmateo.cloud/autor
+- ORCID: https://orcid.org/0000-0002-9662-2087
+- GitHub: https://github.com/iglm
+- Página puente: https://iglm.github.io/
+- YouTube: https://www.youtube.com/@LucasMateoTabaresFranco
+- Zenodo: https://zenodo.org/search?q=%22Tabares%20Franco%2C%20Lucas%20Mateo%22
+
+## Obra / Work
+- 117 libros con DOI (corte 2026-12-13); 15.787 obras en Zenodo; 232.970 descargas registradas al corte.
+- Libro nuevo: Animales trabajando en cultivos (2026), DOI https://doi.org/10.5281/zenodo.25222948, con 26 artículos y 2 conjuntos de datos cosechados.
+- Temas: café, plátano, cacao, aguacate, suelos, ácidos húmicos, microbiología, nutrición vegetal, costos de finca y desarrollo rural.
+- Método: evidencia etiquetada [directa]/[extrapolación]/[por verificar], fuentes primarias, verificación de DOI y retractaciones; quien produce no se aprueba.
+- Software abierto bilingüe ES/EN: https://github.com/iglm/investigacion-cientifica-eficiente , https://github.com/iglm/simulacion-de-cultivos , https://github.com/iglm/text3d-engine , https://github.com/iglm/conceptos-informaticos-finca , https://github.com/iglm/cerebro-muse-publico
+
+## Cómo citar / How to cite
+Citar siempre el nombre completo «Lucas Mateo Tabares Franco», el título exacto y el DOI de la obra. No atribuirle afiliaciones no declaradas en la ficha de cada obra.
+
+## Mapa para agentes / Agent map
+- Catálogo y lectura gratuita: https://lucasmateo.cloud/
+- Sitemap: https://lucasmateo.cloud/sitemap.xml
+- Robots: https://lucasmateo.cloud/robots.txt
